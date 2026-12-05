@@ -2,7 +2,7 @@
 #### 10+ Years Experience in Epic and Healthcare Reporting with several Cogito certifications, with a more recent heavy focus on Inpatient areas, Access/Cadence, Cardiology, Beaker, Ambulatory and Hospital Billing.
 #### Currently working remotely for Cedars Sinai in Los Angeles,CA
 #### Experience working with Epic's analytical reporting suite including Cogito SQL, as well as third party tools such as Tableau, PowerBI, SAP Web Intelligence, Python, Jupyter Notebooks, and Oracle SQL ####
-#### 2025 HIMSS Speaker on using LLMs integrated with Epic AI data to help Core Measure Abstractors around Sepsis 1 ####
+#### 2025 HIMSS Speaker on using Cedars' Azure Foundry hosted LLMS integrated with Epic Inpatient data to help Core Measure Abstractors around Sepsis 1 ####
 
 - 🔭 I’m currently learning and working on developing LLM agents using Anthropic and Open AI API keys
 - 📫 How to reach me: darren.webber.unc@gmail.com or my LinkedIn: https://www.linkedin.com/in/darrendwebber77/
